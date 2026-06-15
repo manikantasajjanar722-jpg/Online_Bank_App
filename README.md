@@ -31,7 +31,7 @@ Flash Messages for User Feedback
 
 MongoDB Database Integration
 
-Tech Stack
+Tech Stack :-
 
 Frontend: EJS, HTML, CSS
 
